@@ -1,0 +1,1004 @@
+{
+	"type": {
+		"China_macro_year": "中国宏观-年度",
+		"China_macro_quarter": "中国宏观-季度",
+		"China_macro_month": "中国宏观-月份"
+	},
+	"common": {
+		"China_macro_year": {
+			"GNI": "国民总收入",
+			"grossDomesticProduct": "国内生产总值",
+			"firstIndustry": "第一产业增加值",
+			"secondaryIndustry": "第二产业增加值",
+			"thirdIndustry": "第三产业增加值",
+			"totalPopulation": "年末总人口",
+			"employmentPersonnel": "就业人员",
+			"disposableIncome": "居民人均可支配收入",
+			"consumptionExpenditure": "居民人均消费支出",
+			"consumerPriceIndex": "居民消费价格指数",
+			"revenue": "财政收入",
+			"expenditure": "财政支出",
+			"fixedAssets": "固定资产投资(不含农户)"
+		},
+		"China_macro_quarter": {
+			"grossDomesticProduct_quarter": "国内生产总值_当季值",
+			"firstIndustry_quarter": "第一产业增加值_当季值",
+			"secondaryIndustry_quarter": "第二产业增加值_当季值",
+			"thirdIndustry_quarter": "第三产业增加值_当季值",
+			"consumptionExpenditure_quarter": "居民人均消费支出_累计值",
+			"disposableIncome_quarter": "居民人均可支配收入_累计值",
+			"totalOutputAFAH": "农林牧渔业总产值_累计值"
+		},
+		"China_macro_month": {
+			"consumerPriceIndex_month": "居民消费价格指数",
+			"governmentRevenue_month": "国家财政收入_当期值",
+			"expenditure_month": "国家财政支出(不含债务还本)_当期值",
+			"Industrial_producers_month": "工业生产者出厂价格指数",
+			"Investment_month": "固定资产投资完成额_累计值"
+		}
+	},
+	"China_macro_year": [
+		{
+			"date": "2018年",
+			"GNI": "",
+			"grossDomesticProduct": "900309",
+			"firstIndustry": "64734",
+			"secondaryIndustry": "366001",
+			"thirdIndustry": "469575",
+			"totalPopulation": "139538",
+			"employmentPersonnel": "77586",
+			"disposableIncome": "28228",
+			"consumptionExpenditure": "19853",
+			"consumerPriceIndex": "102.1",
+			"revenue": "183352",
+			"expenditure": "",
+			"fixedAssets": "635636"
+		},
+		{
+			"date": "2017年",
+			"GNI": "818461",
+			"grossDomesticProduct": "820754.3",
+			"firstIndustry": "62099.5",
+			"secondaryIndustry": "332742.7",
+			"thirdIndustry": "425912.1",
+			"totalPopulation": "139008",
+			"employmentPersonnel": "77640",
+			"disposableIncome": "25974",
+			"consumptionExpenditure": "18322",
+			"consumerPriceIndex": "101.6",
+			"revenue": "172592.77",
+			"expenditure": "203085.49",
+			"fixedAssets": "631683.96"
+		},
+		{
+			"date": "2016年",
+			"GNI": "737074",
+			"grossDomesticProduct": "740060.8",
+			"firstIndustry": "60139.2",
+			"secondaryIndustry": "296547.7",
+			"thirdIndustry": "383373.9",
+			"totalPopulation": "138271",
+			"employmentPersonnel": "77603",
+			"disposableIncome": "23821",
+			"consumptionExpenditure": "17111",
+			"consumerPriceIndex": "102",
+			"revenue": "159604.97",
+			"expenditure": "187755.21",
+			"fixedAssets": "596500.75"
+		},
+		{
+			"date": "2015年",
+			"GNI": "683390.5",
+			"grossDomesticProduct": "685992.9",
+			"firstIndustry": "57774.6",
+			"secondaryIndustry": "282040.3",
+			"thirdIndustry": "346148",
+			"totalPopulation": "137462",
+			"employmentPersonnel": "77451",
+			"disposableIncome": "21966",
+			"consumptionExpenditure": "15712",
+			"consumerPriceIndex": "101.4",
+			"revenue": "152269.23",
+			"expenditure": "175877.77",
+			"fixedAssets": "551590.04"
+		},
+		{
+			"date": "2014年",
+			"GNI": "642097.6",
+			"grossDomesticProduct": "641280.6",
+			"firstIndustry": "55626.3",
+			"secondaryIndustry": "277571.8",
+			"thirdIndustry": "308082.5",
+			"totalPopulation": "136782",
+			"employmentPersonnel": "77253",
+			"disposableIncome": "20167",
+			"consumptionExpenditure": "14491",
+			"consumerPriceIndex": "102",
+			"revenue": "140370.03",
+			"expenditure": "151785.56",
+			"fixedAssets": "501264.87"
+		},
+		{
+			"date": "2013年",
+			"GNI": "588141.2",
+			"grossDomesticProduct": "592963.2",
+			"firstIndustry": "53028.1",
+			"secondaryIndustry": "261956.1",
+			"thirdIndustry": "277979.1",
+			"totalPopulation": "136072",
+			"employmentPersonnel": "76977",
+			"disposableIncome": "18311",
+			"consumptionExpenditure": "13220",
+			"consumerPriceIndex": "102.6",
+			"revenue": "129209.64",
+			"expenditure": "140212.1",
+			"fixedAssets": "435747.43"
+		},
+		{
+			"date": "2012年",
+			"GNI": "537329",
+			"grossDomesticProduct": "538580",
+			"firstIndustry": "49084.5",
+			"secondaryIndustry": "244643.3",
+			"thirdIndustry": "244852.2",
+			"totalPopulation": "135404",
+			"employmentPersonnel": "76704",
+			"disposableIncome": "",
+			"consumptionExpenditure": "",
+			"consumerPriceIndex": "102.6",
+			"revenue": "117253.52",
+			"expenditure": "125952.97",
+			"fixedAssets": "364854.15"
+		},
+		{
+			"date": "2011年",
+			"GNI": "483392.8",
+			"grossDomesticProduct": "487940.2",
+			"firstIndustry": "44781.4",
+			"secondaryIndustry": "227038.8",
+			"thirdIndustry": "216120",
+			"totalPopulation": "134735",
+			"employmentPersonnel": "76420",
+			"disposableIncome": "",
+			"consumptionExpenditure": "",
+			"consumerPriceIndex": "105.4",
+			"revenue": "103874.43",
+			"expenditure": "109247.79",
+			"fixedAssets": "302396.06"
+		},
+		{
+			"date": "2010年",
+			"GNI": "410354.1",
+			"grossDomesticProduct": "412119.3",
+			"firstIndustry": "38430.8",
+			"secondaryIndustry": "191629.8",
+			"thirdIndustry": "182058.6",
+			"totalPopulation": "134091",
+			"employmentPersonnel": "76105",
+			"disposableIncome": "",
+			"consumptionExpenditure": "",
+			"consumerPriceIndex": "103.3",
+			"revenue": "83101.51",
+			"expenditure": "89874.16",
+			"fixedAssets": "241430.89"
+		},
+		{
+			"date": "2009年",
+			"GNI": "347934.9",
+			"grossDomesticProduct": "348517.7",
+			"firstIndustry": "33583.8",
+			"secondaryIndustry": "160171.7",
+			"thirdIndustry": "154762.2",
+			"totalPopulation": "133450",
+			"employmentPersonnel": "75828",
+			"disposableIncome": "",
+			"consumptionExpenditure": "",
+			"consumerPriceIndex": "99.3",
+			"revenue": "68518.3",
+			"expenditure": "76299.93",
+			"fixedAssets": "193920.39"
+		},
+		{
+			"date": "2008年",
+			"GNI": "321229.5",
+			"grossDomesticProduct": "319244.6",
+			"firstIndustry": "32464.1",
+			"secondaryIndustry": "149956.6",
+			"thirdIndustry": "136823.9",
+			"totalPopulation": "132802",
+			"employmentPersonnel": "75564",
+			"disposableIncome": "",
+			"consumptionExpenditure": "",
+			"consumerPriceIndex": "105.9",
+			"revenue": "61330.35",
+			"expenditure": "62592.66",
+			"fixedAssets": "148738.3"
+		},
+		{
+			"date": "2007年",
+			"GNI": "270704",
+			"grossDomesticProduct": "270092.33",
+			"firstIndustry": "27674.1",
+			"secondaryIndustry": "126633.6",
+			"thirdIndustry": "115784.6",
+			"totalPopulation": "132129",
+			"employmentPersonnel": "75321",
+			"disposableIncome": "",
+			"consumptionExpenditure": "",
+			"consumerPriceIndex": "104.8",
+			"revenue": "51321.78",
+			"expenditure": "49781.35",
+			"fixedAssets": "117464.47"
+		}
+
+	],
+	"China_macro_quarter": [
+        {
+			"date": "2019年第一季度",
+			"grossDomesticProduct_quarter": "213432.8",
+			"firstIndustry_quarter": "8769.4",
+			"secondaryIndustry_quarter": "82346.5",
+			"thirdIndustry_quarter": "122316.9",
+			"consumptionExpenditure_quarter": "5538",
+			"disposableIncome_quarter": "8493",
+			"totalOutputAFAH": ""
+		},
+		{
+			"date": "2018年第四季度",
+			"grossDomesticProduct_quarter": "253598.6",
+			"firstIndustry_quarter": "24934.2",
+			"secondaryIndustry_quarter": "104178.1",
+			"thirdIndustry_quarter": "124486.4",
+			"consumptionExpenditure_quarter": "19853",
+			"disposableIncome_quarter": "28228",
+			"totalOutputAFAH": ""
+		},
+		{
+			"date": "2018年第三季度",
+			"grossDomesticProduct_quarter": "229495.5",
+			"firstIndustry_quarter": "18223.6",
+			"secondaryIndustry_quarter": "93264.7",
+			"thirdIndustry_quarter": "118007.2",
+			"consumptionExpenditure_quarter": "14281",
+			"disposableIncome_quarter": "21035",
+			"totalOutputAFAH": ""
+		},
+        {
+			"date": "2018年第二季度",
+			"grossDomesticProduct_quarter": "219295.4",
+			"firstIndustry_quarter": "13001.8",
+			"secondaryIndustry_quarter": "91441.5",
+			"thirdIndustry_quarter": "114852.1",
+			"consumptionExpenditure_quarter": "9609",
+			"disposableIncome_quarter": "14063",
+			"totalOutputAFAH": ""
+		},
+        {
+			"date": "2018年第一季度",
+			"grossDomesticProduct_quarter": "198783.1",
+			"firstIndustry_quarter": "8904",
+			"secondaryIndustry_quarter": "77451.3",
+			"thirdIndustry_quarter": "112427.8",
+			"consumptionExpenditure_quarter": "5162",
+			"disposableIncome_quarter": "7815",
+			"totalOutputAFAH": "16366.5"
+		},
+		{
+			"date": "2017年第四季度",
+			"grossDomesticProduct_quarter": "234582.2",
+			"firstIndustry_quarter": "24238.5",
+			"secondaryIndustry_quarter": "96176.7",
+			"thirdIndustry_quarter": "114167",
+			"consumptionExpenditure_quarter": "18322",
+			"disposableIncome_quarter": "25974",
+			"totalOutputAFAH": "114696.2"
+		},
+		{
+			"date": "2017年第三季度",
+			"grossDomesticProduct_quarter": "211595.5",
+			"firstIndustry_quarter": "19242.1",
+			"secondaryIndustry_quarter": "85232.9",
+			"thirdIndustry_quarter": "107120.5",
+			"consumptionExpenditure_quarter": "13162",
+			"disposableIncome_quarter": "19342",
+			"totalOutputAFAH": "72571.5"
+		},
+		{
+			"date": "2017年第二季度",
+			"grossDomesticProduct_quarter": "200558.7",
+			"firstIndustry_quarter": "13333",
+			"secondaryIndustry_quarter": "83128.5",
+			"thirdIndustry_quarter": "104097.2",
+			"consumptionExpenditure_quarter": "8834",
+			"disposableIncome_quarter": "12932",
+			"totalOutputAFAH": "39528.3"
+		},
+		{
+			"date": "2017年第一季度",
+			"grossDomesticProduct_quarter": "180385.3",
+			"firstIndustry_quarter": "8654",
+			"secondaryIndustry_quarter": "70084.4",
+			"thirdIndustry_quarter": "101646.9",
+			"consumptionExpenditure_quarter": "4796",
+			"disposableIncome_quarter": "7184",
+			"totalOutputAFAH": "15940.9"
+		},
+		{
+			"date": "2016年第四季度",
+			"grossDomesticProduct_quarter": "211151.4",
+			"firstIndustry_quarter": "23005.7",
+			"secondaryIndustry_quarter": "85792.9",
+			"thirdIndustry_quarter": "102352.8",
+			"consumptionExpenditure_quarter": "17111",
+			"disposableIncome_quarter": "23821",
+			"totalOutputAFAH": "112091.3"
+		},
+		{
+			"date": "2016年第三季度",
+			"grossDomesticProduct_quarter": "190362.7",
+			"firstIndustry_quarter": "18569.8",
+			"secondaryIndustry_quarter": "75639",
+			"thirdIndustry_quarter": "96153.9",
+			"consumptionExpenditure_quarter": "12247",
+			"disposableIncome_quarter": "17735",
+			"totalOutputAFAH": "72058.3"
+		},
+		{
+			"date": "2016年第二季度",
+			"grossDomesticProduct_quarter": "180615",
+			"firstIndustry_quarter": "13294.1",
+			"secondaryIndustry_quarter": "73730.7",
+			"thirdIndustry_quarter": "93590.2",
+			"consumptionExpenditure_quarter": "8211",
+			"disposableIncome_quarter": "11886",
+			"totalOutputAFAH": "39654.4"
+		},
+		{
+			"date": "2016年第一季度",
+			"grossDomesticProduct_quarter": "161456.3",
+			"firstIndustry_quarter": "8803.2",
+			"secondaryIndustry_quarter": "61385.1",
+			"thirdIndustry_quarter": "91268.1",
+			"consumptionExpenditure_quarter": "4454",
+			"disposableIncome_quarter": "6619",
+			"totalOutputAFAH": "16119.3"
+		},
+		{
+			"date": "2015年第四季度",
+			"grossDomesticProduct_quarter": "192851.9",
+			"firstIndustry_quarter": "22517.5",
+			"secondaryIndustry_quarter": "78502.9",
+			"thirdIndustry_quarter": "91831.6",
+			"consumptionExpenditure_quarter": "15712",
+			"disposableIncome_quarter": "21966",
+			"totalOutputAFAH": "107056.4"
+		},
+		{
+			"date": "2015年第三季度",
+			"grossDomesticProduct_quarter": "176710.4",
+			"firstIndustry_quarter": "18087.5",
+			"secondaryIndustry_quarter": "71665.3",
+			"thirdIndustry_quarter": "86957.7",
+			"consumptionExpenditure_quarter": "11286",
+			"disposableIncome_quarter": "16367",
+			"totalOutputAFAH": "67892.2"
+		},
+		{
+			"date": "2015年第二季度",
+			"grossDomesticProduct_quarter": "168503",
+			"firstIndustry_quarter": "12486.7",
+			"secondaryIndustry_quarter": "71147.4",
+			"thirdIndustry_quarter": "84868.9",
+			"consumptionExpenditure_quarter": "7546",
+			"disposableIncome_quarter": "10931",
+			"totalOutputAFAH": "36293.9"
+		},
+		{
+			"date": "2015年第一季度",
+			"grossDomesticProduct_quarter": "150986.7",
+			"firstIndustry_quarter": "7770.4",
+			"secondaryIndustry_quarter": "60724.7",
+			"thirdIndustry_quarter": "82491.6",
+			"consumptionExpenditure_quarter": "4076",
+			"disposableIncome_quarter": "6087",
+			"totalOutputAFAH": "14221.6"
+		},
+		{
+			"date": "2014年第四季度",
+			"grossDomesticProduct_quarter": "181182.5",
+			"firstIndustry_quarter": "21522.7",
+			"secondaryIndustry_quarter": "77784.5",
+			"thirdIndustry_quarter": "81875.3",
+			"consumptionExpenditure_quarter": "14491",
+			"disposableIncome_quarter": "20167",
+			"totalOutputAFAH": "102226.1"
+		},
+		{
+			"date": "2014年第三季度",
+			"grossDomesticProduct_quarter": "165711.9",
+			"firstIndustry_quarter": "17675.6",
+			"secondaryIndustry_quarter": "71024.7",
+			"thirdIndustry_quarter": "77011.6",
+			"consumptionExpenditure_quarter": "10402",
+			"disposableIncome_quarter": "14986",
+			"totalOutputAFAH": "64934.4"
+		},
+		{
+			"date": "2014年第二季度",
+			"grossDomesticProduct_quarter": "156461.3",
+			"firstIndustry_quarter": "11653.4",
+			"secondaryIndustry_quarter": "69541.1",
+			"thirdIndustry_quarter": "75266.8",
+			"consumptionExpenditure_quarter": "6916",
+			"disposableIncome_quarter": "10025",
+			"totalOutputAFAH": "34300.4"
+		},
+		{
+			"date": "2014年第一季度",
+			"grossDomesticProduct_quarter": "140618.3",
+			"firstIndustry_quarter": "7491.9",
+			"secondaryIndustry_quarter": "59221.5",
+			"thirdIndustry_quarter": "73905",
+			"consumptionExpenditure_quarter": "3755",
+			"disposableIncome_quarter": "5562",
+			"totalOutputAFAH": "13730"
+		},
+		{
+			"date": "2013年第四季度",
+			"grossDomesticProduct_quarter": "168625.1",
+			"firstIndustry_quarter": "20724.1",
+			"secondaryIndustry_quarter": "74212.5",
+			"thirdIndustry_quarter": "73688.5",
+			"consumptionExpenditure_quarter": "13220",
+			"disposableIncome_quarter": "18311",
+			"totalOutputAFAH": "96995.3"
+		},
+		{
+			"date": "2013年第三季度",
+			"grossDomesticProduct_quarter": "152905.3",
+			"firstIndustry_quarter": "16593.1",
+			"secondaryIndustry_quarter": "66750",
+			"thirdIndustry_quarter": "69562.3",
+			"consumptionExpenditure_quarter": "9476",
+			"disposableIncome_quarter": "13557",
+			"totalOutputAFAH": "60984.3"
+		},
+		{
+			"date": "2013年第二季度",
+			"grossDomesticProduct_quarter": "143967",
+			"firstIndustry_quarter": "10842.3",
+			"secondaryIndustry_quarter": "65131.3",
+			"thirdIndustry_quarter": "67993.4",
+			"consumptionExpenditure_quarter": "6257",
+			"disposableIncome_quarter": "9049",
+			"totalOutputAFAH": "32364.7"
+		},
+		{
+			"date": "2013年第一季度",
+			"grossDomesticProduct_quarter": "129747",
+			"firstIndustry_quarter": "7169.6",
+			"secondaryIndustry_quarter": "55862.3",
+			"thirdIndustry_quarter": "66715",
+			"consumptionExpenditure_quarter": "3370",
+			"disposableIncome_quarter": "5006",
+			"totalOutputAFAH": "13206.4"
+		}
+
+	],
+	"China_macro_month": [
+		{
+			"date": "2019.4",
+			"consumerPriceIndex_month": "102.5",
+			"governmentRevenue_month": "",
+			"expenditure_month": "",
+			"Industrial_producers_month": "100.9",
+			"Investment_month": ""
+		},
+		{
+			"date": "2019.3",
+			"consumerPriceIndex_month": "102.3",
+			"governmentRevenue_month": "",
+			"expenditure_month": "",
+			"Industrial_producers_month": "100.4",
+			"Investment_month": ""
+		},
+		{
+			"date": "2019.2",
+			"consumerPriceIndex_month": "101.5",
+			"governmentRevenue_month": "",
+			"expenditure_month": "",
+			"Industrial_producers_month": "100.1",
+			"Investment_month": ""
+		},
+		{
+			"date": "2019.1",
+			"consumerPriceIndex_month": "101.7",
+			"governmentRevenue_month": "",
+			"expenditure_month": "",
+			"Industrial_producers_month": "100.1",
+			"Investment_month": ""
+		},
+		{
+			"date": "2018.12",
+			"consumerPriceIndex_month": "101.9",
+			"governmentRevenue_month": "",
+			"expenditure_month": "",
+			"Industrial_producers_month": "100.9",
+			"Investment_month": ""
+		},
+		{
+			"date": "2018.11",
+			"consumerPriceIndex_month": "102.2",
+			"governmentRevenue_month": "10775",
+			"expenditure_month": "16431",
+			"Industrial_producers_month": "102.7",
+			"Investment_month": ""
+		},
+		{
+			"date": "2018.10",
+			"consumerPriceIndex_month": "102.5",
+			"governmentRevenue_month": "15726.6",
+			"expenditure_month": "12030.8",
+			"Industrial_producers_month": "103.3",
+			"Investment_month": ""
+		},
+		{
+			"date": "2018.9",
+			"consumerPriceIndex_month": "102.5",
+			"governmentRevenue_month": "12963.1",
+			"expenditure_month": "22616",
+			"Industrial_producers_month": "103.6",
+			"Investment_month": ""
+		},
+		{
+			"date": "2018.8",
+			"consumerPriceIndex_month": "102.3",
+			"governmentRevenue_month": "11076.9",
+			"expenditure_month": "15137",
+			"Industrial_producers_month": "104.1",
+			"Investment_month": ""
+		},
+		{
+			"date": "2018.7",
+			"consumerPriceIndex_month": "102.1",
+			"governmentRevenue_month": "17460.7",
+			"expenditure_month": "13944.4",
+			"Industrial_producers_month": "104.6",
+			"Investment_month": ""
+		},
+        {
+			"date": "2018.6",
+			"consumerPriceIndex_month": "101.9",
+			"governmentRevenue_month": "17680.2",
+			"expenditure_month": "28896.9",
+			"Industrial_producers_month": "104.7",
+			"Investment_month": ""
+		},
+        {
+			"date": "2018.5",
+			"consumerPriceIndex_month": "101.8",
+			"governmentRevenue_month": "17631",
+			"expenditure_month": "17003",
+			"Industrial_producers_month": "104.1",
+			"Investment_month": ""
+		},
+        {
+			"date": "2018.4",
+			"consumerPriceIndex_month": "101.8",
+			"governmentRevenue_month": "18473",
+			"expenditure_month": "14696",
+			"Industrial_producers_month": "103.4",
+			"Investment_month": ""
+		},
+		{
+			"date": "2018.3",
+			"consumerPriceIndex_month": "102.1",
+			"governmentRevenue_month": "13993",
+			"expenditure_month": "21935.2",
+			"Industrial_producers_month": "103.1",
+			"Investment_month": "100763"
+		},
+		{
+			"date": "2018.2",
+			"consumerPriceIndex_month": "102.9",
+			"governmentRevenue_month": "12932.3",
+			"expenditure_month": "16134.3",
+			"Industrial_producers_month": "103.7",
+			"Investment_month": "44626"
+		},
+		{
+			"date": "2018.1",
+			"consumerPriceIndex_month": "101.5",
+			"governmentRevenue_month": "23621.1",
+			"expenditure_month": "12927.6",
+			"Industrial_producers_month": "104.3",
+			"Investment_month": ""
+		},
+		{
+			"date": "2017.12",
+			"consumerPriceIndex_month": "101.8",
+			"governmentRevenue_month": "",
+			"expenditure_month": "",
+			"Industrial_producers_month": "104.9",
+			"Investment_month": "631683.96"
+		},
+		{
+			"date": "2017.11",
+			"consumerPriceIndex_month": "101.7",
+			"governmentRevenue_month": "11385",
+			"expenditure_month": "16566",
+			"Industrial_producers_month": "105.8",
+			"Investment_month": "575057.05"
+		},
+		{
+			"date": "2017.10",
+			"consumerPriceIndex_month": "101.9",
+			"governmentRevenue_month": "16234",
+			"expenditure_month": "11122",
+			"Industrial_producers_month": "106.9",
+			"Investment_month": "517817.98"
+		},
+		{
+			"date": "2017.9",
+			"consumerPriceIndex_month": "101.6",
+			"governmentRevenue_month": "12714",
+			"expenditure_month": "20246.4",
+			"Industrial_producers_month": "106.9",
+			"Investment_month": "458478.18"
+		},
+		{
+			"date": "2017.8",
+			"consumerPriceIndex_month": "101.8",
+			"governmentRevenue_month": "10652.5",
+			"expenditure_month": "14647.3",
+			"Industrial_producers_month": "106.3",
+			"Investment_month": "394150.13"
+		},
+		{
+			"date": "2017.7",
+			"consumerPriceIndex_month": "101.4",
+			"governmentRevenue_month": "16456.5",
+			"expenditure_month": "13496",
+			"Industrial_producers_month": "105.5",
+			"Investment_month": "337409.49"
+		},
+		{
+			"date": "2017.6",
+			"consumerPriceIndex_month": "101.5",
+			"governmentRevenue_month": "17082.4",
+			"expenditure_month": "27015.9",
+			"Industrial_producers_month": "105.5",
+			"Investment_month": "280604.83"
+		},
+		{
+			"date": "2017.5",
+			"consumerPriceIndex_month": "101.5",
+			"governmentRevenue_month": "16073.4",
+			"expenditure_month": "16914.8",
+			"Industrial_producers_month": "105.5",
+			"Investment_month": "203718.27"
+		},
+		{
+			"date": "2017.4",
+			"consumerPriceIndex_month": "101.2",
+			"governmentRevenue_month": "16784.2",
+			"expenditure_month": "13635.5",
+			"Industrial_producers_month": "106.4",
+			"Investment_month": "144326.84"
+		},
+		{
+			"date": "2017.3",
+			"consumerPriceIndex_month": "100.9",
+			"governmentRevenue_month": "12912.5",
+			"expenditure_month": "21057.5",
+			"Industrial_producers_month": "107.6",
+			"Investment_month": "93777.06"
+		},
+		{
+			"date": "2017.2",
+			"consumerPriceIndex_month": "100.8",
+			"governmentRevenue_month": "11245.4",
+			"expenditure_month": "10924.3",
+			"Industrial_producers_month": "107.8",
+			"Investment_month": "41377.89"
+		},
+		{
+			"date": "2017.1",
+			"consumerPriceIndex_month": "102.5",
+			"governmentRevenue_month": "20208.1",
+			"expenditure_month": "13935.4",
+			"Industrial_producers_month": "106.9",
+			"Investment_month": ""
+		},
+		{
+			"date": "2016.12",
+			"consumerPriceIndex_month": "102.1",
+			"governmentRevenue_month": "",
+			"expenditure_month": "",
+			"Industrial_producers_month": "105.5",
+			"Investment_month": "596501"
+		},
+		{
+			"date": "2016.11",
+			"consumerPriceIndex_month": "102.3",
+			"governmentRevenue_month": "11491",
+			"expenditure_month": "18064",
+			"Industrial_producers_month": "103.3",
+			"Investment_month": "538547.98"
+		},
+		{
+			"date": "2016.10",
+			"consumerPriceIndex_month": "102.1",
+			"governmentRevenue_month": "15359.2",
+			"expenditure_month": "11818.5",
+			"Industrial_producers_month": "101.2",
+			"Investment_month": "484429.02"
+		},
+		{
+			"date": "2016.9",
+			"consumerPriceIndex_month": "101.9",
+			"governmentRevenue_month": "11221.9",
+			"expenditure_month": "19836.2",
+			"Industrial_producers_month": "100.1",
+			"Investment_month": "426906.44"
+		},
+		{
+			"date": "2016.8",
+			"consumerPriceIndex_month": "101.3",
+			"governmentRevenue_month": "9894.1",
+			"expenditure_month": "14186.8",
+			"Industrial_producers_month": "99.2",
+			"Investment_month": "366339.19"
+		},
+		{
+			"date": "2016.7",
+			"consumerPriceIndex_month": "101.8",
+			"governmentRevenue_month": "14770.2",
+			"expenditure_month": "12768.3",
+			"Industrial_producers_month": "98.3",
+			"Investment_month": "311694.33"
+		},
+		{
+			"date": "2016.6",
+			"consumerPriceIndex_month": "101.9",
+			"governmentRevenue_month": "15634.1",
+			"expenditure_month": "22636.9",
+			"Industrial_producers_month": "97.4",
+			"Investment_month": "258359.96"
+		},
+		{
+			"date": "2016.5",
+			"consumerPriceIndex_month": "102",
+			"governmentRevenue_month": "15460.8",
+			"expenditure_month": "15460.5",
+			"Industrial_producers_month": "97.2",
+			"Investment_month": "187670.98"
+		},
+		{
+			"date": "2016.4",
+			"consumerPriceIndex_month": "102.3",
+			"governmentRevenue_month": "15522.9",
+			"expenditure_month": "13109.3",
+			"Industrial_producers_month": "96.6",
+			"Investment_month": "132591.95"
+		},
+		{
+			"date": "2016.3",
+			"consumerPriceIndex_month": "102.3",
+			"governmentRevenue_month": "11511.2",
+			"expenditure_month": "16788",
+			"Industrial_producers_month": "95.7",
+			"Investment_month": "85842.83"
+		},
+		{
+			"date": "2016.2",
+			"consumerPriceIndex_month": "102.3",
+			"governmentRevenue_month": "10218.5",
+			"expenditure_month": "11036.2",
+			"Industrial_producers_month": "95.1",
+			"Investment_month": "38007.8"
+		},
+		{
+			"date": "2016.1",
+			"consumerPriceIndex_month": "101.8",
+			"governmentRevenue_month": "17166.3",
+			"expenditure_month": "10134.1",
+			"Industrial_producers_month": "94.7",
+			"Investment_month": ""
+		},
+		{
+			"date": "2015.12",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "",
+			"expenditure_month": "",
+			"Industrial_producers_month": "94.1",
+			"Investment_month": "551590.04"
+			
+		},
+		{
+			"date": "2015.11",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "11087.4",
+			"expenditure_month": "16069.4",
+			"Industrial_producers_month": "94.1",
+			"Investment_month": "497182.15"
+		},
+		{
+			"date": "2015.10",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "14435.1",
+			"expenditure_month": "13491.4",
+			"Industrial_producers_month": "94.1",
+			"Investment_month": "447424.88"
+		},
+		{
+			"date": "2015.9",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "10891.9",
+			"expenditure_month": "17798.7",
+			"Industrial_producers_month": "94.1",
+			"Investment_month": "394531.04"
+		},
+		{
+			"date": "2015.8",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "9671.3",
+			"expenditure_month": "12843.5",
+			"Industrial_producers_month": "94.1",
+			"Investment_month": "338977.36"
+		},
+		{
+			"date": "2015.7",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "14249.4",
+			"expenditure_month": "12732.4",
+			"Industrial_producers_month": "94.6",
+			"Investment_month": "288468.5"
+		},
+		{
+			"date": "2015.6",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "15335.2",
+			"expenditure_month": "18814",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2015.5",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "14355.5",
+			"expenditure_month": "13124.2",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2015.4",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "13502.1",
+			"expenditure_month": "12534.5",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2015.3",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "10690.6",
+			"expenditure_month": "13950.1",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2015.2",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "9513.1",
+			"expenditure_month": "10728.4",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2015.1",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "16203.4",
+			"expenditure_month": "8136.8",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2014.12",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "",
+			"expenditure_month": "",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2014.11",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "9952.9",
+			"expenditure_month": "12758.6",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2014.10",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "13280.2",
+			"expenditure_month": "9909.8",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2014.9",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "9953",
+			"expenditure_month": "14025.5",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2014.8",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "9109.2",
+			"expenditure_month": "10203.7",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2014.7",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "12661.6",
+			"expenditure_month": "10256.2",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2014.6",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "13461.1",
+			"expenditure_month": "16522",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2014.5",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "13670",
+			"expenditure_month": "12789.8",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2014.4",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "12481.3",
+			"expenditure_month": "9409.8",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2014.3",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "10103.2",
+			"expenditure_month": "13365.8",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2014.2",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "9488",
+			"expenditure_month": "6913.4",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		},
+		{
+			"date": "2014.1",
+			"consumerPriceIndex_month": "",
+			"governmentRevenue_month": "15434.5",
+			"expenditure_month": "10153.3",
+			"Industrial_producers_month": "",
+			"Investment_month": ""
+		}
+	]
+}
+
