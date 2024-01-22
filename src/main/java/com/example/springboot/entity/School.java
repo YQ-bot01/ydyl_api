@@ -16,7 +16,7 @@ import lombok.experimental.Accessors;
  * 
  * </p>
  *
- * @author swb
+ * @author zhang
  * @since 2024-01-22
  */
 @Getter
@@ -32,7 +32,7 @@ public class School implements Serializable {
     @TableId(value = "school_id", type = IdType.AUTO)
     private Integer schoolId;
 
-    @ApiModelProperty("学校名称	")
+    @ApiModelProperty("学校名称")
     @TableField("school_name")
     private String schoolName;
 
@@ -40,7 +40,23 @@ public class School implements Serializable {
     @TableField("school_profile")
     private String schoolProfile;
 
-    @ApiModelProperty("学校位置")
+    @ApiModelProperty("经纬度")
     @TableField("school_location")
     private String schoolLocation;
+
+    @ApiModelProperty("经度")
+    @TableField("school_lng")
+    private String schoolLng;
+
+    @ApiModelProperty("纬度")
+    @TableField("school_alt")
+    private String schoolAlt;
+
+    @ApiModelProperty("所属联盟")
+    @TableField("Affiliation")
+    private String affiliation;
+
+    @ApiModelProperty("加入时间")
+    @TableField("joinTime")
+    private String joinTime;
 }

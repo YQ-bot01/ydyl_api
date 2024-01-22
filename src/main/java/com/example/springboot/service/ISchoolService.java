@@ -8,7 +8,7 @@ import com.baomidou.mybatisplus.extension.service.IService;
  *  服务类
  * </p>
  *
- * @author swb
+ * @author zhang
  * @since 2024-01-22
  */
 public interface ISchoolService extends IService<School> {
