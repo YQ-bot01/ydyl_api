@@ -9,7 +9,7 @@ import com.baomidou.mybatisplus.extension.service.IService;
  * </p>
  *
  * @author swb
- * @since 2023-10-06
+ * @since 2024-01-22
  */
 public interface ISchoolService extends IService<School> {
 

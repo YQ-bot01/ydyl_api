@@ -20,9 +20,9 @@ public class MysqlGenerator {
     /**
      * 数据源配置（修改成MySQL）
      */
-    protected static String URL = "jdbc:mysql://localhost:3307/ydyl?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=GMT%2B8";
+    protected static String URL = "jdbc:mysql://43.138.13.54:3306/ydyl?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=GMT%2B8";
     protected static String USERNAME = "root";
-    protected static String PASSWORD = "123123";
+    protected static String PASSWORD = "yan25";
 
     protected static DataSourceConfig.Builder DATA_SOURCE_CONFIG = new DataSourceConfig.Builder(URL, USERNAME, PASSWORD);
 

@@ -1,6 +1,8 @@
 package com.example.springboot.entity;
 
+import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableField;
+import com.baomidou.mybatisplus.annotation.TableId;
 import com.baomidou.mybatisplus.annotation.TableName;
 import java.io.Serializable;
 import io.swagger.annotations.ApiModel;
@@ -15,7 +17,7 @@ import lombok.experimental.Accessors;
  * </p>
  *
  * @author swb
- * @since 2023-10-06
+ * @since 2024-01-22
  */
 @Getter
 @Setter
@@ -26,19 +28,19 @@ public class School implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
-    @ApiModelProperty("大学名称")
-    @TableField("School_name")
+    @ApiModelProperty("学校id")
+    @TableId(value = "school_id", type = IdType.AUTO)
+    private Integer schoolId;
+
+    @ApiModelProperty("学校名称	")
+    @TableField("school_name")
     private String schoolName;
 
-    @ApiModelProperty("大学校徽")
-    @TableField("School_imgurl")
-    private String schoolImgurl;
+    @ApiModelProperty("学校简介")
+    @TableField("school_profile")
+    private String schoolProfile;
 
-    @ApiModelProperty("大学介绍")
-    @TableField("School_introduce")
-    private String schoolIntroduce;
-
-    @ApiModelProperty("经纬度")
-    @TableField("School_point")
-    private String schoolPoint;
+    @ApiModelProperty("学校位置")
+    @TableField("school_location")
+    private String schoolLocation;
 }

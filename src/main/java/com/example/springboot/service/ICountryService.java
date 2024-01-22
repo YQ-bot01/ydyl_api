@@ -8,8 +8,8 @@ import com.baomidou.mybatisplus.extension.service.IService;
  *  服务类
  * </p>
  *
- * @author root
- * @since 2023-11-11
+ * @author swb
+ * @since 2024-01-22
  */
 public interface ICountryService extends IService<Country> {
 
