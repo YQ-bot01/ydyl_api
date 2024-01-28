@@ -13,7 +13,7 @@ import lombok.experimental.Accessors;
 
 /**
  * <p>
- * 
+ *
  * </p>
  *
  * @author swb
@@ -63,4 +63,16 @@ public class Country implements Serializable {
     @ApiModelProperty("经纬度")
     @TableField("longitude_latitude")
     private String longitudeLatitude;
+
+    @ApiModelProperty("图片位置")
+    @TableField("img")
+    private String img;
+
+    @ApiModelProperty("经度")
+    @TableField("longitude")
+    private String longitude;
+
+    @ApiModelProperty("纬度")
+    @TableField("latitude")
+    private String latitude;
 }

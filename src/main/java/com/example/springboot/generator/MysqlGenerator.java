@@ -44,6 +44,7 @@ public class MysqlGenerator {
                 .globalConfig((scanner, builder) ->
 //                    builder就是globalConfig的构建器
                                 builder.fileOverride() // 覆盖已生成文件
+
                                         .outputDir(System.getProperty("user.dir") + "\\src\\main\\java")
                                         .author(scanner.apply("请输入你的用户名"))
                                         .enableSwagger()

@@ -1,7 +1,15 @@
 package com.example.springboot.controller;
 
+import com.example.springboot.commom.Result;
+import com.example.springboot.entity.Country;
+import com.example.springboot.mapper.CountryMapper;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.CrossOrigin;
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+
+import java.util.List;
 
 /**
  * <p>
@@ -11,8 +19,20 @@ import org.springframework.web.bind.annotation.RestController;
  * @author swb
  * @since 2024-01-22
  */
+@CrossOrigin
 @RestController
-@RequestMapping("/country")
+
 public class CountryController {
+
+
+    @Autowired
+    CountryMapper countryMapper;
+
+    //获取所有国家相关信息
+    @GetMapping("/country")
+    public Result getAllCountryInfo() {
+        List<Country> countryList = countryMapper.getAllCountryInfo();
+        return Result.success(countryList);
+    }
 
 }
