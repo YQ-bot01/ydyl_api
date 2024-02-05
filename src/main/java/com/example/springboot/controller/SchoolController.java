@@ -6,24 +6,14 @@ import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.example.springboot.commom.Result;
 import com.example.springboot.entity.School;
 import com.example.springboot.service.ISchoolService;
-import org.apache.commons.collections4.Get;
-import org.springframework.core.io.ClassPathResource;
-import org.springframework.http.HttpHeaders;
-import org.springframework.http.MediaType;
-import org.springframework.http.ResponseEntity;
-import org.springframework.util.StreamUtils;
 import org.springframework.web.bind.annotation.*;
 
 import javax.annotation.Resource;
-import java.io.File;
-import java.io.IOException;
-import java.io.InputStream;
-import java.lang.reflect.Type;
 import java.util.List;
 
 /**
  * <p>
- *  前端控制器
+ * 前端控制器
  * </p>
  *
  * @author zhang
@@ -35,11 +25,11 @@ public class SchoolController {
 
     @Resource
     private ISchoolService iSchoolService;
+
     @RequestMapping(value = "getSchoolByPage", method = RequestMethod.GET)
-    public Result getSchoolByPage(@RequestParam(name = "current") long current){
+    public Result getSchoolByPage(@RequestParam(name = "current") long current) {
         // 创建分页对象，指定第一页，每页大小为10
         Page<School> page = new Page<>(current, 20);
-
         // 执行分页查询
         IPage<School> pageResult = iSchoolService.page(page);
         // List<School> list = iSchoolService.list();
@@ -47,7 +37,7 @@ public class SchoolController {
     }
 
     @RequestMapping(value = "getSchoolAll", method = RequestMethod.GET)
-    public Result getSchoolAll(){
+    public Result getSchoolAll() {
 
         List<School> schoolAll = iSchoolService.list();
         return Result.success(schoolAll);
@@ -61,6 +51,26 @@ public class SchoolController {
         List<School> searchResult = iSchoolService.list(wrapper);
 
         return Result.success(searchResult);
+    }
+
+    @RequestMapping(value = "searchAffiliationSchool", method = RequestMethod.POST)
+    public Result searchAffiliationSchool(@RequestParam(name = "affiliation") String affiliation) {
+        QueryWrapper<School> wrapper = new QueryWrapper<>();
+        wrapper.like("Affiliation", affiliation);
+        List<School> searchResult = iSchoolService.list(wrapper);
+
+        return Result.success(searchResult);
+    }
+
+    @RequestMapping(value = "queryAllianceByPage", method = RequestMethod.GET)
+    public Result queryAllianceByPage(@RequestParam(name = "current") long current) {
+        QueryWrapper<School> wrapper = new QueryWrapper<>();
+        wrapper.groupBy("Affiliation");
+        wrapper.select("Affiliation", "MAX(joinTime) AS joinTime");
+        Page<School> page = new Page<>(current, 12);
+        // 执行分页查询
+        IPage<School> pageResult = iSchoolService.page(page, wrapper);
+        return Result.success(pageResult);
     }
 
 }
