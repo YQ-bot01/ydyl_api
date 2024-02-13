@@ -46,7 +46,7 @@ public class TenYearsWordCloud implements Serializable {
 
     @ApiModelProperty("中文备注")
     @TableField("chinese_name")
-    private String chinesName;
+    private String chineseName;
 
     @ApiModelProperty("中文备注")
     @TableField("describe")
