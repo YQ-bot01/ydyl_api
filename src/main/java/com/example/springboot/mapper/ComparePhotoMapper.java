@@ -2,7 +2,6 @@ package com.example.springboot.mapper;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import com.example.springboot.entity.ComparePhoto;
-import com.example.springboot.entity.Country;
 import org.apache.ibatis.annotations.Select;
 
 import java.util.List;
