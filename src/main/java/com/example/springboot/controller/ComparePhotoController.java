@@ -29,6 +29,7 @@ public class ComparePhotoController {
     @GetMapping("/comparePhoto")
     public Result getAllComparePhoto(){
         List<ComparePhoto> comparePhotoList = comparePhotoMapper.getAllComparePhotoInfo();
+        System.out.println(comparePhotoList);
         return Result.success(comparePhotoList);
     }
 
