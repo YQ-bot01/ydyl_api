@@ -35,5 +35,4 @@ public class CountryController {
         return Result.success(countryList);
     }
 
-
 }
