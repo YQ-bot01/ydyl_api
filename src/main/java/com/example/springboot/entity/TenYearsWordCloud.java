@@ -13,7 +13,7 @@ import lombok.experimental.Accessors;
 
 /**
  * <p>
- * 
+ *
  * </p>
  *
  * @author swb
@@ -33,18 +33,22 @@ public class TenYearsWordCloud implements Serializable {
     private Integer id;
 
     @ApiModelProperty("十年的中外关于一带一路的词")
-    @TableField("ten_years_word")
-    private String tenYearsWord;
+    @TableField("name")
+    private String name;
 
     @ApiModelProperty("次数")
-    @TableField("ten_years_word_counts")
-    private String tenYearsWordCounts;
+    @TableField("value")
+    private String value;
 
     @ApiModelProperty("国家名称")
     @TableField("country_name")
     private String countryName;
 
     @ApiModelProperty("中文备注")
-    @TableField("chines_notes")
-    private String chinesNotes;
+    @TableField("chinese_name")
+    private String chineseName;
+
+    @ApiModelProperty("中文备注")
+    @TableField("describe")
+    private String describe;
 }
