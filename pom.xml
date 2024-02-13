@@ -119,6 +119,24 @@
                 </configuration>
             </plugin>
         </plugins>
+        <resources>
+            <!-- 打包webapp下的资源到META-INF/resources目录下
+                    注：此操作后resources资源就不会再进行打包-->
+            <resource>
+                <directory>src/main/webapp</directory>
+                <targetPath>META-INF/resources</targetPath>
+                <includes>
+                    <include>**/**</include>
+                </includes>
+            </resource>
+            <!-- 打包resources下的资源 -->
+            <resource>
+                <directory>src/main/resources</directory>
+                <includes>
+                    <include>**/**</include>
+                </includes>
+            </resource>
+        </resources>
     </build>
 
     <repositories>
