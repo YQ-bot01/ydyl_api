@@ -35,7 +35,12 @@ public class Country implements Serializable {
     @ApiModelProperty("国家名称")
     @TableField("country_name")
     private String countryName;
-
+    @ApiModelProperty("加入时间")
+    @TableField("join_year")
+    private Integer joinYear;
+    @ApiModelProperty("合作度指数")
+    @TableField("cooperate_index")
+    private Float cooperateIndex;
     @ApiModelProperty("国家首都")
     @TableField("country_capital")
     private String countryCapital;
