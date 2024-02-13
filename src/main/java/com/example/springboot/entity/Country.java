@@ -75,4 +75,8 @@ public class Country implements Serializable {
     @ApiModelProperty("纬度")
     @TableField("latitude")
     private String latitude;
+
+    @ApiModelProperty("加入时间")
+    @TableField("join_year")
+    private Integer joinYear;
 }
