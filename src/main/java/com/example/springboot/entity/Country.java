@@ -23,7 +23,7 @@ import lombok.experimental.Accessors;
 @Setter
 @Accessors(chain = true)
 @TableName("country")
-@ApiModel(value = "Country对象", description = "")
+@ApiModel(value = "Country对象")
 public class Country implements Serializable {
 
     private static final long serialVersionUID = 1L;
@@ -84,7 +84,4 @@ public class Country implements Serializable {
     @TableField("latitude")
     private String latitude;
 
-    @ApiModelProperty("加入时间")
-    @TableField("join_year")
-    private Integer joinYear;
 }

@@ -23,7 +23,7 @@ import lombok.experimental.Accessors;
 @Setter
 @Accessors(chain = true)
 @TableName("school")
-@ApiModel(value = "School对象", description = "")
+@ApiModel(value = "School对象")
 public class School implements Serializable {
 
     private static final long serialVersionUID = 1L;
@@ -59,4 +59,8 @@ public class School implements Serializable {
     @ApiModelProperty("加入时间")
     @TableField("joinTime")
     private String joinTime;
+
+    @ApiModelProperty("是否有学校校徽(1是有0是没有)")
+    @TableField(value = "hasSchoolImage")
+    private Integer hasSchoolImage;
 }

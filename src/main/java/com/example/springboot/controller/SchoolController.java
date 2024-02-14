@@ -46,7 +46,7 @@ public class SchoolController {
     @RequestMapping(value = "searchSchool", method = RequestMethod.POST)
     public Result searchSchool(@RequestParam(name = "schoolName") String schoolName) {
         QueryWrapper<School> wrapper = new QueryWrapper<>();
-        wrapper.like("school_name", schoolName);
+        wrapper.eq("school_name", schoolName);
 
         List<School> searchResult = iSchoolService.list(wrapper);
 
@@ -56,7 +56,8 @@ public class SchoolController {
     @RequestMapping(value = "searchAffiliationSchool", method = RequestMethod.POST)
     public Result searchAffiliationSchool(@RequestParam(name = "affiliation") String affiliation) {
         QueryWrapper<School> wrapper = new QueryWrapper<>();
-        wrapper.like("Affiliation", affiliation);
+        wrapper.eq("Affiliation", affiliation);
+        wrapper.eq("hasSchoolImage",1);
         List<School> searchResult = iSchoolService.list(wrapper);
 
         return Result.success(searchResult);
