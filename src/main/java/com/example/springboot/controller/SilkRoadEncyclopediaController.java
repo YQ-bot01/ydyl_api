@@ -29,7 +29,7 @@ public class SilkRoadEncyclopediaController {
 
     //获取所有国家相关信息
     @GetMapping("/encyclopediaList")
-    public Result getAllCountryInfo() {
+    public Result getAllEncyclopediaInfo() {
         List<SilkRoadEncyclopedia> encyclopediaList = silkRoadEncyclopediaMapper.getAllEncyclopediaInfo();
 //        System.out.println("丝路百科内容：" + encyclopediaList);
         return Result.success(encyclopediaList);

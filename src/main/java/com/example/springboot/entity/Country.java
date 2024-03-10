@@ -32,6 +32,14 @@ public class Country implements Serializable {
     @TableId(value = "country_id", type = IdType.AUTO)
     private Integer countryId;
 
+    @ApiModelProperty("加入时间")
+    @TableField("join_year")
+    private String joinYear;
+
+    @ApiModelProperty("合作度")
+    @TableField("cooperate_index")
+    private String cooperateIndex;
+
     @ApiModelProperty("国家名称")
     @TableField("country_name")
     private String countryName;
@@ -76,7 +84,4 @@ public class Country implements Serializable {
     @TableField("latitude")
     private String latitude;
 
-    @ApiModelProperty("加入时间")
-    @TableField("join_year")
-    private Integer joinYear;
 }
