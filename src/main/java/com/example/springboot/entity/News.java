@@ -13,7 +13,7 @@ import lombok.experimental.Accessors;
 
 /**
  * <p>
- * 
+ *
  * </p>
  *
  * @author Swb
@@ -62,4 +62,8 @@ public class News implements Serializable {
     @ApiModelProperty("详细内容")
     @TableField("details")
     private String details;
+
+    @ApiModelProperty("沟通方式")
+    @TableField("communication")
+    private String communication;
 }

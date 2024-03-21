@@ -16,6 +16,6 @@ import java.util.List;
  * @since 2024-03-01
  */
 public interface NewsMapper extends BaseMapper<News> {
-    @Select("SELECT * From news")
+    @Select("SELECT * FROM `news` WHERE SUBSTRING(time, 1, 4) = '2024' ORDER BY STR_TO_DATE(REPLACE(REPLACE(time, '年', '-'), '月', '-'), '%Y-%m-%d')DESC;\n")
     List<News> getAllNews();
 }

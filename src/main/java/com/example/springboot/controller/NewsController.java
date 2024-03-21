@@ -5,10 +5,7 @@ import com.example.springboot.entity.Country;
 import com.example.springboot.entity.News;
 import com.example.springboot.mapper.NewsMapper;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.web.bind.annotation.CrossOrigin;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
@@ -27,7 +24,7 @@ public class NewsController {
     @Autowired
     NewsMapper newsMapper;
     //获取所有新闻
-    @GetMapping("/news")
+    @PostMapping("/news")
     public Result getAllNews() {
         List<News> newsList = newsMapper.getAllNews();
         return Result.success(newsList);
