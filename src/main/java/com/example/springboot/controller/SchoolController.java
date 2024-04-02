@@ -68,10 +68,11 @@ public class SchoolController {
         QueryWrapper<School> wrapper = new QueryWrapper<>();
         wrapper.groupBy("Affiliation");
         wrapper.select("Affiliation", "MAX(joinTime) AS joinTime");
-        Page<School> page = new Page<>(current, 12);
+        Page<School> page = new Page<>(current, 19);
         // 执行分页查询
         IPage<School> pageResult = iSchoolService.page(page, wrapper);
         return Result.success(pageResult);
     }
+
 
 }
