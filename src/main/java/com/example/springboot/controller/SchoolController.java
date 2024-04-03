@@ -63,16 +63,17 @@ public class SchoolController {
         return Result.success(searchResult);
     }
 
-    @RequestMapping(value = "queryAllianceByPage", method = RequestMethod.GET)
-    public Result queryAllianceByPage(@RequestParam(name = "current") long current) {
-        QueryWrapper<School> wrapper = new QueryWrapper<>();
-        wrapper.groupBy("Affiliation");
-        wrapper.select("Affiliation", "MAX(joinTime) AS joinTime");
-        Page<School> page = new Page<>(current, 19);
-        // 执行分页查询
-        IPage<School> pageResult = iSchoolService.page(page, wrapper);
-        return Result.success(pageResult);
-    }
+//    @RequestMapping(value = "queryAllianceByPage", method = RequestMethod.GET)
+//    public Result queryAllianceByPage(@RequestParam(name = "current") long current) {
+//        QueryWrapper<School> wrapper = new QueryWrapper<>();
+//        wrapper.groupBy("Affiliation");
+//        wrapper.select("Affiliation", "MAX(joinTime) AS joinTime");
+//        Page<School> page = new Page<>(current, 20);
+//        // 执行分页查询
+//        IPage<School> pageResult = iSchoolService.page(page, wrapper);
+//        System.out.println(Result.success(pageResult));
+//        return Result.success(pageResult);
+//    }
 
 
 }
