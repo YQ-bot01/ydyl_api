@@ -3,10 +3,12 @@ server:
 spring:
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://43.138.13.54:3306/ydyl?useSSL=false&useUnicode=true&characterEncoding=UTF-8&serverTimezone=GMT%2b8
+#    url: jdbc:mysql://43.138.13.54:3306/ydyl?useSSL=false&useUnicode=true&characterEncoding=UTF-8&serverTimezone=GMT%2b8
+#    username: root
+#    password: yan25
+    url: jdbc:mysql://localhost:3306/ydyl?useSSL=false&useUnicode=true&characterEncoding=UTF-8&serverTimezone=GMT%2b8
     username: root
-    password: yan25
-
+    password: 123456
 
   servlet:
     multipart:
