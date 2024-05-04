@@ -33,6 +33,10 @@ public class SchoolLeague implements Serializable {
     private Integer schoolLeagueId;
 
     @ApiModelProperty("学校联盟名称")
-    @TableField("school_league_name")
-    private String schoolLeagueName;
+    @TableField("Affiliation")
+    private String Affiliation;
+
+    @ApiModelProperty("加入时间")
+    @TableField("joinTime")
+    private String joinTime;
 }
