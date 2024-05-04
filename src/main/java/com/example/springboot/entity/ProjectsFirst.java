@@ -13,7 +13,7 @@ import lombok.experimental.Accessors;
 
 /**
  * <p>
- * 
+ *
  * </p>
  *
  * @author swb
@@ -49,7 +49,7 @@ public class ProjectsFirst implements Serializable {
     private String img;
 
     @ApiModelProperty("详细信息")
-    @TableField("describe")
+    @TableField("`describe`")
     private String describe;
 
     @ApiModelProperty("项目名称")
